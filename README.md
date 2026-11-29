@@ -1,4 +1,4 @@
-# Liftz — app de academia (PWA)
+# Liftz — o Duolingo da academia (PWA)
 
 ## Publicar no GitHub Pages
 1. Crie um repositório público no GitHub e envie todos os arquivos desta pasta (exceto `.claude/`).
@@ -10,7 +10,7 @@
 - **iPhone (Safari):** abra o link → botão Compartilhar → *Adicionar à Tela de Início*.
 
 ## Atualizar o app
-Ao mudar qualquer arquivo, troque `liftz-v1` para `liftz-v2` (etc.) no topo do `sw.js`.
+Ao mudar qualquer arquivo, troque `liftz-v2` para `liftz-v3` (etc.) no topo do `sw.js`.
 O celular baixa a versão nova em segundo plano e a usa na próxima abertura.
 
 ## Dados
@@ -36,3 +36,25 @@ Pontos de cada músculo = 50% força + 50% medidas (cada critério de 0 a 150):
 | Mestre | 90 |
 
 Os limites ficam em `RANKS`, `F_SCALE` e `M_SCALE` no `app.js`.
+
+## Tubão (mascote)
+- As expressões ficam em `mascote/tubao-feliz|orgulhoso|provocador|decepcionado|bravo`.
+  O app tenta `.svg`, depois `.png`, depois `.webp` — é só substituir o arquivo mantendo o nome.
+  (As artes atuais são provisórias, recortadas do PDF.)
+- As falas ficam em `frases-tubao.json`, uma lista por situação. O app sorteia uma.
+  Marcadores: `{musculo}`, `{rank}`, `{nivel}`, `{semanas}`, `{faltam}`, `{dias}`, `{conquista}`.
+
+## Jogo
+- Sequência semanal: bateu a meta (2 a 6 dias) → +1 semana. A cada 4 semanas completas ganha
+  1 escudo (máx. 2), usado sozinho numa semana falhada.
+- XP: treino do dia 50 · série 5 (até 10 por registro) · recorde 120 · medidas 40 (só peso 15) ·
+  semana completa 150 + 25 por semana de sequência · conquista 75. Bônus de sequência +10%/semana (até +100%).
+- Valores em `XP`, curva em `levelReq` e conquistas em `ACH`, no topo do `app.js`.
+
+## Estrutura dos dados (v2)
+`{ version, user:{id}, profile:{goal, weeklyGoal, baseline, targetWeight}, workouts, bodylogs,
+overrides, game:{xp, xpLog[], weeks{}, streak, shields, achievements{}}, meta }`
+- Dados da v1 são migrados sozinhos ao abrir (XP retroativo) e uma cópia da versão antiga fica em
+  `liftz:data:real:backup-v1` no localStorage.
+- Pensado para a fase 2: `user.id` estável, `xpLog` com a semana de cada ganho (XP semanal para ligas),
+  histórico de semanas e conquistas com data.

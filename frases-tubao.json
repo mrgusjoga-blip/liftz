@@ -1,0 +1,80 @@
+{
+  "_info": "Falas do Tubão por situação. O app sorteia uma frase da lista. Marcadores disponíveis: {musculo}, {rank}, {nivel}, {semanas}, {faltam}, {dias}, {conquista}. Pode editar à vontade (mantenha as chaves).",
+
+  "abrir_app": [
+    "E aí, monstro! Bora pra cima hoje?",
+    "Tubarão não para de nadar. Você não para de treinar!",
+    "Nível {nivel} e subindo. Faltam {faltam} treinos pra fechar a semana!",
+    "{semanas} semanas de sequência. Não vamos quebrar isso agora, né?",
+    "Cheguei! Já aqueceu ou vai ficar me olhando?"
+  ],
+  "treino_registrado": [
+    "Isso aí! Mais um treino pro currículo!",
+    "Boa! Esse shape não se constrói sozinho.",
+    "Treino registrado! Faltam {faltam} pra bater a meta da semana.",
+    "Mandou bem! Agora come e descansa, que músculo cresce no sofá também.",
+    "É isso! Sangue na água, ferro na mão!"
+  ],
+  "medidas_registradas": [
+    "Medidas anotadas! A fita métrica não mente.",
+    "Boa! Agora dá pra ver a evolução de verdade.",
+    "Medido e registrado. Bora ver esses números subirem!"
+  ],
+  "voltou": [
+    "Olha quem voltou! Senti sua falta, parceiro.",
+    "Faz {dias} dias, hein? Relaxa, o importante é voltar. Bora!",
+    "Sumiu mas voltou! Hoje a gente recupera o tempo perdido."
+  ],
+  "descanso": [
+    "Hoje é dia de descanso. Músculo cresce quando você recupera!",
+    "Descansar também é treinar. Dorme bem e come direito!",
+    "Meta da semana encaminhada. Pode curtir o descanso, campeão."
+  ],
+
+  "recorde": [
+    "RECORDE PESSOAL! Que monstro!",
+    "Novo recorde! O ferro tá com medo de você.",
+    "Bateu o recorde! Hoje você nadou mais rápido que o tubarão."
+  ],
+  "subiu_rank": [
+    "{musculo} subiu pra {rank}! Tá ficando gigante!",
+    "Olha só: {musculo} no {rank}! Respeita!",
+    "Promoção! {musculo} agora é {rank}."
+  ],
+  "subiu_nivel": [
+    "NÍVEL {nivel}! Bora que tem muito mais!",
+    "Subiu pro nível {nivel}! O tubarão aprova.",
+    "Nível {nivel} desbloqueado. Você tá voando!"
+  ],
+  "semana_completa": [
+    "Semana fechada! {semanas} semanas de sequência!",
+    "Meta batida! Sequência de {semanas} semanas. Que disciplina!",
+    "Mais uma semana na conta. {semanas} e contando!"
+  ],
+  "conquista": [
+    "Conquista desbloqueada: {conquista}!",
+    "Medalha nova: {conquista}! Pendura no peito!",
+    "{conquista}! Essa vai pra estante."
+  ],
+
+  "musculo_esquecido": [
+    "E o treino de {musculo}, hein? Faz {dias} dias...",
+    "Tá esquecendo de {musculo}? Tá chorando no canto da academia.",
+    "{dias} dias sem treinar {musculo}. Vai virar tubarão de um lado só?"
+  ],
+  "sequencia_perigo": [
+    "Ô! Faltam {faltam} treinos e só {dias} dias. Levanta daí!",
+    "Sua sequência de {semanas} semanas tá em PERIGO! Bora treinar!",
+    "Não me faz perder a sequência! Faltam {faltam} treinos!"
+  ],
+  "perdeu_sequencia": [
+    "Perdeu a sequência de {semanas} semanas... Bora recomeçar hoje.",
+    "Poxa... a sequência zerou. Mas tubarão não desiste, bora de novo!",
+    "Semana passada não rolou. Essa aqui é nossa, combinado?"
+  ],
+  "usou_escudo": [
+    "Usei um escudo pra salvar sua sequência. Não acostuma, hein!",
+    "Escudo gasto! Sua sequência de {semanas} semanas tá viva. Por pouco...",
+    "Te salvei dessa vez com um escudo. Essa semana capricha!"
+  ]
+}
